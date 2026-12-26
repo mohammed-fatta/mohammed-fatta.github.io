@@ -61,6 +61,7 @@ header{padding:72px 0 40px;border-bottom:2px solid var(--ink)}
 .meta dd{margin:0}
 .shots{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
 .shots img{border-radius:3px;border:1px solid var(--line)}
+.shots img.cut{border:0;border-radius:0}
 .caption{font-family:var(--mono);font-size:.75rem;color:var(--muted);margin-top:8px}
 
 footer{padding:36px 0 64px;color:var(--muted);font-family:var(--mono);font-size:.75rem;
@@ -118,7 +119,7 @@ footer{padding:36px 0 64px;color:var(--muted);font-family:var(--mono);font-size:
     <p>A team project to predict failures from Scania's air pressure system dataset: 170 anonymised sensor readings from 60,000 trucks, where a missed failure costs far more than a false alarm. My part was preparing the data for the models.</p>
     <p>Only about 1% of trucks have a complete record, and failure trucks have about twice as many gaps as the others, so deleting every incomplete row was not an option. I removed rows more than 60% empty (224 rows, only 2 of them failures) and columns more than 70% empty, filled the remaining gaps with the median, and balanced the training set with SMOTE. The official 16,000-truck test file was kept for the final evaluation.</p>
     <div class="shots">
-      <img src="scania-missing.png" alt="Two charts: share of values missing per column and per row, each with its cut-off marked" width="1309" height="407" loading="lazy">
+      <picture><source srcset="scania-missing-dark.png" media="(prefers-color-scheme: dark)"><img class="cut" src="scania-missing-light.png" alt="Two charts: share of values missing per column and per row, each with its cut-off marked" width="1309" height="407" loading="lazy"></picture>
     </div>
     <p class="caption">Missing-data analysis with both cut-offs marked.</p>
     <dl class="meta">
@@ -142,12 +143,18 @@ footer{padding:36px 0 64px;color:var(--muted);font-family:var(--mono);font-size:
 
   <article class="project">
     <div class="idx">05</div>
-    <h2 class="ptitle">Smart pet feeder</h2>
+    <h2 class="ptitle"><a href="https://mohammed-fatta.github.io/smart-pet-feeder-report.pdf">Smart pet feeder</a></h2>
     <p class="context">IE 202, Engineering Design 2 · working prototype</p>
-    <p>A sealed automatic feeder with a separate water system, for a course brief that called for a working prototype that is cost effective and can be demonstrated in class. I handled the planning documents for the team.</p>
+    <p>An automatic feeder that serves two scheduled meals a day by weight. A motor turns the dispenser in short pulses until a scale under the dish reads 30 g. An ESP32 controls it, logs each meal, and shows the status on a small display and on a phone page over its own Wi-Fi. The water side refills by gravity and needs no power.</p>
+    <p>In testing, two 30 g meals weighed 30 g and 32.4 g. The prototype cost SAR 740 against a SAR 600 budget, and the food-level sensor is not working yet.</p>
+    <div class="shots" style="max-width:320px">
+      <img class="cut" src="pet-feeder.webp" alt="The pet feeder prototype: a tall food hopper with a dispenser over a purple bowl, next to a gravity water bottle and bowl" width="678" height="814" loading="lazy">
+    </div>
+    <p class="caption">The built prototype.</p>
     <dl class="meta">
-      <dt>Role</dt><dd>Project planning — work breakdown structure, Gantt chart in MS Project, linear responsibility chart, and report structure.</dd>
-      <dt>Team</dt><dd>Team project, Section DD</dd>
+      <dt>Role</dt><dd>Wrote the final report, and made the work breakdown structure, Gantt chart in MS Project and responsibility chart.</dd>
+      <dt>Team</dt><dd>Team project</dd>
+      <dt>Report</dt><dd><a href="https://mohammed-fatta.github.io/smart-pet-feeder-report.pdf">Read the full report (PDF, 49 pages)</a></dd>
     </dl>
   </article>
 </main>
