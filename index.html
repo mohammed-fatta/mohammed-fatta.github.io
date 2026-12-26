@@ -62,6 +62,9 @@ header{padding:72px 0 40px;border-bottom:2px solid var(--ink)}
 .shots{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
 .shots img{border-radius:3px;border:1px solid var(--line)}
 .shots img.cut{border:0;border-radius:0}
+.wide{margin-top:20px;width:min(1080px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%);overflow-x:auto}
+.wide img{width:100%;min-width:860px}
+@media (max-width:760px){.wide{width:100%;margin-left:0;transform:none}}
 .caption{font-family:var(--mono);font-size:.75rem;color:var(--muted);margin-top:8px}
 
 footer{padding:36px 0 64px;color:var(--muted);font-family:var(--mono);font-size:.75rem;
@@ -163,6 +166,20 @@ footer{padding:36px 0 64px;color:var(--muted);font-family:var(--mono);font-size:
       <dt>Role</dt><dd>Wrote the final report, and made the work breakdown structure, Gantt chart in MS Project and responsibility chart.</dd>
       <dt>Team</dt><dd>Team project</dd>
       <dt>Report</dt><dd><a href="https://mohammed-fatta.github.io/smart-pet-feeder-report.pdf">Read the full report (PDF, 49 pages)</a></dd>
+    </dl>
+  </article>
+
+  <article class="project">
+    <div class="idx">06</div>
+    <h2 class="ptitle">Recycling plant layout</h2>
+    <p class="context">Plant layout · material flow</p>
+    <p>A concept layout for a plant that turns animal by-products into protein meal, fat and fertiliser. Material moves one way, from the raw side through cooking to the clean side. A hygiene barrier separates the two, with separate changing rooms and truck access on each side. Manure and wet organics skip the cookers and go to biogas and composting.</p>
+    <div class="wide" tabindex="0" role="region" aria-label="Plant layout drawing, scrolls sideways on small screens">
+      <img src="plant-layout.svg" alt="Plant layout: raw truck yard, raw side, cooking, hygiene barrier, clean side with press, dryer, mill, bagging and warehouse, plus utilities, wastewater treatment and a separate organics line" width="1410" height="815" loading="lazy">
+    </div>
+    <p class="caption">Simplified for publishing. Not to scale.</p>
+    <dl class="meta">
+      <dt>Focus</dt><dd>One-way flow, separation of raw and clean areas, utilities and waste streams.</dd>
     </dl>
   </article>
 </main>
