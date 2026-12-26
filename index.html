@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Fatta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: a technical index — numbered project entries on a single measured column, metadata set in mono. */
+:root{
+  --bg:#f4f5f7; --surface:#ffffff; --ink:#15181d; --muted:#5c6470;
+  --line:#d9dde3; --accent:#1f5fd0; --accent-soft:#e8eefb;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1116; --surface:#161a21; --ink:#e7eaef; --muted:#939cab;
+  --line:#272d37; --accent:#6f9df5; --accent-soft:#18243a; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0e1116; --surface:#161a21; --ink:#e7eaef; --muted:#939cab;
+  --line:#272d37; --accent:#6f9df5; --accent-soft:#18243a; color-scheme:dark;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:var(--accent)}
+h1,h2,h3{text-wrap:balance;margin:0}
+img{max-width:100%;height:auto;display:block}
+
+/* Header */
+header{padding:72px 0 40px;border-bottom:2px solid var(--ink)}
+.name{font-size:clamp(2.1rem,6vw,3rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.role{margin-top:14px;font-size:1.0625rem;color:var(--muted);max-width:60ch}
+.role strong{color:var(--ink);font-weight:600}
+.links{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;font-family:var(--mono);font-size:.8125rem;text-decoration:none;
+  padding:7px 14px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink)}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Section label */
+.section-label{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);padding:34px 0 0}
+
+/* Project entries */
+.project{padding:34px 0;border-bottom:1px solid var(--line)}
+.project:last-of-type{border-bottom:none}
+.idx{font-family:var(--mono);font-size:.8125rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.ptitle{font-size:1.4rem;font-weight:600;letter-spacing:-.01em;margin-top:4px}
+.ptitle a{text-decoration:none;color:var(--ink);border-bottom:2px solid var(--accent-soft)}
+.ptitle a:hover{border-bottom-color:var(--accent)}
+.context{font-family:var(--mono);font-size:.8125rem;color:var(--muted);margin-top:8px}
+.project p{margin:14px 0 0;max-width:65ch}
+.meta{margin-top:18px;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;
+  font-size:.875rem;border-left:2px solid var(--line);padding-left:16px}
+.meta dt{font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--muted);padding-top:2px}
+.meta dd{margin:0}
+.shots{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.shots img{border-radius:3px;border:1px solid var(--line)}
+.caption{font-family:var(--mono);font-size:.75rem;color:var(--muted);margin-top:8px}
+
+footer{padding:36px 0 64px;color:var(--muted);font-family:var(--mono);font-size:.75rem;
+  border-top:1px solid var(--line);margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1 class="name">Mohammed Fatta</h1>
+    <p class="role">Third-year <strong>Industrial Engineering</strong> student at King Abdulaziz University, Jeddah. Working toward supply chain and operations.</p>
+    <nav class="links">
+      <a href="https://www.linkedin.com/in/mohammed-fatta-83264b311">LinkedIn</a>
+      <a href="https://github.com/mohammed-fatta">GitHub</a>
+      <a href="mailto:mohammedfatta.25@gmail.com">mohammedfatta.25@gmail.com</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="section-label">Selected projects</p>
+
+  <article class="project">
+    <div class="idx">01</div>
+    <h2 class="ptitle"><a href="https://github.com/mohammed-fatta/fury-rage">Fury Rage</a></h2>
+    <p class="context">First-person melee roguelike · Unreal Engine 5.9</p>
+    <p>A wave-based melee game in development: a rage and combo system driving punches, slams and throws, fifteen monster types across twelve-wave runs, eight weapons with levels, and a street full of hazards such as exploding cars and falling power lines. It has more than 500 automated in-game checks, plus a bot that plays full runs from wave 1 to 12.</p>
+    <div class="shots">
+      <img src="banner.jpg" alt="Monsters charging down a neon-lit street in Fury Rage" width="1600" height="800" loading="lazy">
+      <img src="city-street.jpg" alt="The game's city street at dusk" width="1600" height="900" loading="lazy">
+    </div>
+    <p class="caption">Blender renders. Gameplay footage is in the GitHub repository. First playable build: 22 December 2026.</p>
+    <dl class="meta">
+      <dt>Role</dt><dd>Solo. Design, direction and testing.</dd>
+      <dt>Built with</dt><dd>Unreal Engine 5.9, C++, Blender. Code written with AI assistance under my direction.</dd>
+    </dl>
+  </article>
+
+  <article class="project">
+    <div class="idx">02</div>
+    <h2 class="ptitle"><a href="https://colab.research.google.com/drive/1mP9Qj8ouLBXLVhUHUkHiOPrCWLy_vDUo">Supplier research assistant</a></h2>
+    <p class="context">KAUST Academy AI Specialization · open project</p>
+    <p>An AI-assisted sourcing workflow for finding regional distributors. It collects the public distributor pages of five outdoor and camping brands, builds a table of direct quotes, checks them against the live pages, then scores and ranks the brands with a weighted model in Python. One of the five had a Gulf distributor, in Dubai. None listed Saudi Arabia.</p>
+    <dl class="meta">
+      <dt>Role</dt><dd>Individual project, done with AI tools.</dd>
+      <dt>Built with</dt><dd>NotebookLM, Claude, Google Colab, Python</dd>
+    </dl>
+  </article>
+
+  <article class="project">
+    <div class="idx">03</div>
+    <h2 class="ptitle"><a href="https://colab.research.google.com/drive/1HDABtRDg1hPk22iQeW0lgrXZPSIAsINk">Predictive maintenance on heavy truck sensor data</a></h2>
+    <p class="context">IE 321 · APS Failure at Scania Trucks dataset</p>
+    <p>A team project to predict failures from Scania's air pressure system dataset: 170 anonymised sensor readings from 60,000 trucks, where a missed failure costs far more than a false alarm. My part was preparing the data for the models.</p>
+    <p>Only about 1% of trucks have a complete record, and failure trucks have about twice as many gaps as the others, so deleting every incomplete row was not an option. I removed rows more than 60% empty (224 rows, only 2 of them failures) and columns more than 70% empty, filled the remaining gaps with the median, and balanced the training set with SMOTE. The official 16,000-truck test file was kept for the final evaluation.</p>
+    <div class="shots">
+      <img src="scania-missing.png" alt="Two charts: share of values missing per column and per row, each with its cut-off marked" width="1309" height="407" loading="lazy">
+    </div>
+    <p class="caption">Missing-data analysis with both cut-offs marked.</p>
+    <dl class="meta">
+      <dt>Role</dt><dd>Data preprocessing — missing values, class imbalance, scaling, and the train/validation/test split.</dd>
+      <dt>Team</dt><dd>4 members</dd>
+      <dt>Built with</dt><dd>Python, pandas, scikit-learn, imbalanced-learn</dd>
+      <dt>Data</dt><dd>APS Failure at Scania Trucks, UCI repository</dd>
+    </dl>
+  </article>
+
+  <article class="project">
+    <div class="idx">04</div>
+    <h2 class="ptitle">Markov chains for machine reliability</h2>
+    <p class="context">Linear Algebra, Math 241 · term project</p>
+    <p>Modelling CNC machine breakdown as a set of states with transition probabilities, solving for the long-run distribution, and pairing it with Gauss-Jordan elimination for production planning. My part came at the end: verifying the results, comparing them from an engineering point of view, and writing the conclusion.</p>
+    <dl class="meta">
+      <dt>Role</dt><dd>Verification, engineering comparison and conclusion.</dd>
+      <dt>Team</dt><dd>6 members</dd>
+    </dl>
+  </article>
+
+  <article class="project">
+    <div class="idx">05</div>
+    <h2 class="ptitle">Smart pet feeder</h2>
+    <p class="context">IE 202, Engineering Design 2 · working prototype</p>
+    <p>A sealed automatic feeder with a separate water system, for a course brief that called for a working prototype that is cost effective and can be demonstrated in class. I handled the planning documents for the team.</p>
+    <dl class="meta">
+      <dt>Role</dt><dd>Project planning — work breakdown structure, Gantt chart in MS Project, linear responsibility chart, and report structure.</dd>
+      <dt>Team</dt><dd>Team project, Section DD</dd>
+    </dl>
+  </article>
+</main>
+
+<footer class="wrap">
+  Jeddah, Saudi Arabia · mohammedfatta.25@gmail.com
+</footer>
+
+</body>
+</html>
